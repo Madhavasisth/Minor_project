@@ -1,0 +1,2 @@
+test.txt|a948904f2f0f479b8f8197694b30184b0d2ed1c1cd2a1ec0fb85d299a192a447
+/home/madhav/file_integrity_checker/test.txt|e7a2b6aa328f233211ce4565d686ea10d72918de70e283aadf078a3b0e3be970
